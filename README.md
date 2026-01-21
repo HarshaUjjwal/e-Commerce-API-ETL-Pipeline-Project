@@ -1,0 +1,1 @@
+This project is designed for beginners learning ETL processes. It demonstrates connecting to a PostgreSQL database, extracting data, performing basic transformations, and loading it to another location. Includes Python scripts and examples for hands-on practice.
